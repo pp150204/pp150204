@@ -32,7 +32,7 @@
 
 I am a Software & AI Engineer passionate about bridging the gap between **intelligent deep learning models** and **production-grade mobile & web applications**. My work spans building **RAG-based video query systems**, deploying **quantized on-device CNNs (TensorFlow Lite) in Flutter**, and architecting **scalable full-stack platforms with Firebase & FastAPI**.
 
-With **300+ LeetCode algorithmic problems solved in C++** and a competitive hackathon track record, I thrive on writing clean, performant, and reliable software.
+With **200+ LeetCode algorithmic problems solved in C++** and a competitive hackathon track record, I thrive on writing clean, performant, and reliable software.
 
 - 🔭 **Currently Building**: Intelligent AI Agent workflows and high-performance multimodal applications.
 - 🧠 **Core Competencies**: Generative AI (RAG, LangChain, Vector DBs), Edge Machine Learning (CNNs, TFLite), Cross-Platform Architecture (Flutter, Dart), and Low-Level C++ Integration (FFI).
